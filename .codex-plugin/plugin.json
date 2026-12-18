@@ -1,0 +1,31 @@
+{
+  "name": "feishu-doc-copy-with-images-skill",
+  "version": "0.1.0",
+  "description": "Copy an authorized Feishu/Lark document into a new private document while preserving image display sizes.",
+  "author": {
+    "name": "liuyewang",
+    "url": "https://github.com/liuyewang"
+  },
+  "homepage": "https://github.com/liuyewang/feishu-doc-copy-with-images-skill",
+  "repository": "https://github.com/liuyewang/feishu-doc-copy-with-images-skill",
+  "license": "MIT",
+  "keywords": ["feishu", "lark", "document", "copy", "images"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Feishu Doc Copy with Images",
+    "shortDescription": "Copy Feishu/Lark docs preserving image display sizes",
+    "longDescription": "Fetch an authorized Feishu or Lark document as XML, create a new private document, and verify that image display sizes match the source. Requires a locally logged-in lark-cli.",
+    "developerName": "liuyewang",
+    "category": "Productivity",
+    "composerIcon": "./assets/icon.svg",
+    "capabilities": ["Document copy", "Image size verification"],
+    "websiteURL": "https://github.com/liuyewang/feishu-doc-copy-with-images-skill",
+    "privacyPolicyURL": "https://github.com/liuyewang/feishu-doc-copy-with-images-skill/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/liuyewang/feishu-doc-copy-with-images-skill/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Copy this Feishu doc to a new private doc and keep the images from stretching.",
+      "Duplicate this Lark document with images and verify the image sizes."
+    ],
+    "brandColor": "#1D4ED8"
+  }
+}

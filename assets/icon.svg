@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Feishu Doc Copy with Images</title>
+  <rect width="512" height="512" rx="112" fill="#1D4ED8"/>
+  <rect x="118" y="96" width="216" height="280" rx="24" fill="#EFF6FF"/>
+  <rect x="146" y="132" width="160" height="18" rx="9" fill="#93C5FD"/>
+  <rect x="146" y="176" width="160" height="18" rx="9" fill="#93C5FD"/>
+  <rect x="146" y="220" width="112" height="18" rx="9" fill="#93C5FD"/>
+  <rect x="270" y="238" width="140" height="150" rx="24" fill="#FFFFFF"/>
+  <circle cx="310" cy="286" r="16" fill="#F59E0B"/>
+  <path d="M286 366 L330 322 L356 348 L382 318 L398 366 Z" fill="#1D4ED8"/>
+</svg>

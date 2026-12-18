@@ -1,0 +1,20 @@
+{
+  "name": "feishu-doc-copy-with-images-marketplace",
+  "interface": {
+    "displayName": "Feishu Doc Copy with Images"
+  },
+  "plugins": [
+    {
+      "name": "feishu-doc-copy-with-images-skill",
+      "source": {
+        "source": "local",
+        "path": "."
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
