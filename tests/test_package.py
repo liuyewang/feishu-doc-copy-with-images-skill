@@ -57,5 +57,44 @@ class TestPackage(unittest.TestCase):
         self.assertIn("不含遥测", zh)
 
 
+class TestCli(unittest.TestCase):
+    SCRIPT = SKILL_DIR / "scripts" / "images.py"
+
+    def run_cli(self, *args):
+        import subprocess, sys
+        return subprocess.run([sys.executable, str(self.SCRIPT), *map(str, args)], text=True, capture_output=True)
+
+    def doc(self, path, content):
+        path.write_text(json.dumps({"data": {"document": {"content": content}}}), encoding="utf-8")
+
+    def test_missing_source_file_message(self):
+        r = self.run_cli("prepare", "nope.json", "out.xml")
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("找不到文件", r.stderr)
+        self.assertNotIn("Traceback", r.stderr)
+
+    def test_existing_output_not_overwritten(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            self.doc(root / "src.json", "<p>正文</p>")
+            (root / "out.xml").write_text("keep", encoding="utf-8")
+            r = self.run_cli("prepare", root / "src.json", root / "out.xml")
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("输出文件已存在", r.stderr)
+            self.assertEqual((root / "out.xml").read_text(encoding="utf-8"), "keep")
+
+    def test_verify_mismatch_message_is_chinese(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            self.doc(root / "src.json", "<p>甲</p>")
+            self.doc(root / "others.json", "<p>乙</p>")
+            r = self.run_cli("verify", root / "src.json", root / "others.json")
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("核对失败", r.stderr)
+            self.assertNotIn("Traceback", r.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()

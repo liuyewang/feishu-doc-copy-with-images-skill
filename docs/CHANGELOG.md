@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4
+
+- CLI errors are now Chinese with a next step instead of a Python traceback: missing input file, non-JSON input, missing `data.document.content`, XML that cannot be parsed, an existing output file (never overwritten), and a verify mismatch (reports source/copy image counts). Three CLI tests added.
+
 ## 0.1.3
 
 - Newcomer-focused README/SKILL polish: profile note, first-run check, temp cleanup and DEST wording; README aligned with permissions and missing-tool handling.
