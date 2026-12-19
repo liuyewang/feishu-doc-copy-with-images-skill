@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- Force UTF-8 on stdout/stderr so Chinese messages are not backslash-escaped on Windows; CLI tests decode as UTF-8.
+
 ## 0.1.4
 
 - CLI errors are now Chinese with a next step instead of a Python traceback: missing input file, non-JSON input, missing `data.document.content`, XML that cannot be parsed, an existing output file (never overwritten), and a verify mismatch (reports source/copy image counts). Three CLI tests added.

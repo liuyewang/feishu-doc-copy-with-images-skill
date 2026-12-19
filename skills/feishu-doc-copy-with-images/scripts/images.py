@@ -4,6 +4,7 @@ import json
 import math
 from pathlib import Path
 import re
+import sys
 from xml.etree import ElementTree as ET
 
 
@@ -54,6 +55,9 @@ def read(path):
 
 
 def main():
+    for stream in (sys.stderr, sys.stdout):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=["prepare", "verify"])
     parser.add_argument("source", type=Path)

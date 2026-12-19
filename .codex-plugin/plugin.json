@@ -1,6 +1,6 @@
 {
   "name": "feishu-doc-copy-with-images-skill",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Copy an authorized Feishu/Lark document into a new private document while preserving image display sizes.",
   "author": {
     "name": "liuyewang",

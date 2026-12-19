@@ -1,6 +1,6 @@
 {
   "code": "feishu-doc-copy-with-images",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "type": "skill",
   "source": "生财 SkillHub",
   "url": "https://scys.com/skillhub/skills/skl_feishu-doc-copy-with-images",
@@ -34,5 +34,5 @@
       "when": "回读副本并核对图片/文本后"
     }
   ],
-  "changelog": "命令行错误提示中文化：文件不存在、非 JSON、缺字段、XML 无法解析、输出文件已存在、核对不一致都给出原因和下一步；补对应单测。"
+  "changelog": "命令行输出在 Windows 下强制 UTF-8（避免中文被转义成 \\uXXXX）；CLI 测试统一 UTF-8 读取。"
 }

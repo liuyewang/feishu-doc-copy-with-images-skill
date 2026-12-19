@@ -62,7 +62,7 @@ class TestCli(unittest.TestCase):
 
     def run_cli(self, *args):
         import subprocess, sys
-        return subprocess.run([sys.executable, str(self.SCRIPT), *map(str, args)], text=True, capture_output=True)
+        return subprocess.run([sys.executable, str(self.SCRIPT), *map(str, args)], text=True, capture_output=True, encoding="utf-8", errors="replace")
 
     def doc(self, path, content):
         path.write_text(json.dumps({"data": {"document": {"content": content}}}), encoding="utf-8")
