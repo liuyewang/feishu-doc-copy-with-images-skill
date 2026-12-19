@@ -19,7 +19,7 @@
 
 ## 使用前准备
 
-要求：Python 3.9+、Node ≥16、已登录且能读源文档/新建文档的飞书官方开源 CLI `lark-cli`。
+要求：Python 3.9+（https://www.python.org/downloads/）、Node.js ≥16（https://nodejs.org/）、飞书官方开源 CLI `lark-cli`（https://github.com/larksuite/cli）已登录，且有源文档读取与新建文档权限（自建应用需开通云文档读写权限）。未安装、未初始化、未登录或权限不足时停止操作，请用户先完成安装/授权；不要改用其他写接口或伪造结果。
 
 1. 安装固定版本：`npm install -g @larksuite/cli@1.0.101`
 2. 初始化应用配置：`lark-cli config init --app-id <YOUR_APP_ID> --app-secret-stdin --brand feishu`

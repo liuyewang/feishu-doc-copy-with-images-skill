@@ -1,6 +1,6 @@
 {
   "code": "feishu-doc-copy-with-images",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "skill",
   "source": "生财 SkillHub",
   "url": "https://scys.com/skillhub/skills/skl_feishu-doc-copy-with-images",
@@ -34,5 +34,5 @@
       "when": "回读副本并核对图片/文本后"
     }
   ],
-  "changelog": "补充 lark-cli 的官方来源、固定版本安装、初始化与用户登录授权步骤、所需权限，以及未接入或授权不足时的处理办法。"
+  "changelog": "补充 Python/Node 官方获取方式与 lark-cli 版本验证；修正试用版说明与 README 一致；补齐未接入或授权不足时的处理说明。"
 }

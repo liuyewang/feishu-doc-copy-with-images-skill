@@ -19,7 +19,7 @@ Not for: bypassing document copy restrictions, copying comments/permissions/hist
 
 ## Before you start
 
-Requirements: Python 3.9+, Node ≥16, and Feishu's open-source `lark-cli` logged in with a user identity that can read the source document and create a new one.
+Requirements: Python 3.9+ (https://www.python.org/downloads/), Node.js ≥16 (https://nodejs.org/), and Feishu's open-source `lark-cli` (https://github.com/larksuite/cli) logged in with a user identity that can read the source document and create a new one. The self-built app needs cloud-document read/write permission and must be able to read the source doc and create documents. If `lark-cli` is missing, not initialized, not logged in, or lacks permission, stop and ask the user to finish installation/authorization; do not use another write path or fabricate results.
 
 1. Install the pinned CLI version: `npm install -g @larksuite/cli@1.0.101`
 2. Initialize your app config: `lark-cli config init --app-id <YOUR_APP_ID> --app-secret-stdin --brand feishu`
