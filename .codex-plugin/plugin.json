@@ -1,6 +1,6 @@
 {
   "name": "feishu-doc-copy-with-images-skill",
-  "version": "0.1.0",
+  "version": "0.1.4",
   "description": "Copy an authorized Feishu/Lark document into a new private document while preserving image display sizes.",
   "author": {
     "name": "liuyewang",
@@ -9,7 +9,13 @@
   "homepage": "https://github.com/liuyewang/feishu-doc-copy-with-images-skill",
   "repository": "https://github.com/liuyewang/feishu-doc-copy-with-images-skill",
   "license": "MIT",
-  "keywords": ["feishu", "lark", "document", "copy", "images"],
+  "keywords": [
+    "feishu",
+    "lark",
+    "document",
+    "copy",
+    "images"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Feishu Doc Copy with Images",
@@ -18,7 +24,10 @@
     "developerName": "liuyewang",
     "category": "Productivity",
     "composerIcon": "./assets/icon.svg",
-    "capabilities": ["Document copy", "Image size verification"],
+    "capabilities": [
+      "Document copy",
+      "Image size verification"
+    ],
     "websiteURL": "https://github.com/liuyewang/feishu-doc-copy-with-images-skill",
     "privacyPolicyURL": "https://github.com/liuyewang/feishu-doc-copy-with-images-skill/blob/main/PRIVACY.md",
     "termsOfServiceURL": "https://github.com/liuyewang/feishu-doc-copy-with-images-skill/blob/main/LICENSE",
