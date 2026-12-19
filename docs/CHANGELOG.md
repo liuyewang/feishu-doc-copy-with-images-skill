@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Newcomer-focused README/SKILL polish: profile note, first-run check, temp cleanup and DEST wording; README aligned with permissions and missing-tool handling.
+
 ## 0.1.2
 
 - Document Python/Node official sources and lark-cli version check; align trial-version wording with README and describe handling when lark-cli or permissions are unavailable (SkillHub K6).

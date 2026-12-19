@@ -2,6 +2,8 @@
 
 Copy an authorized Feishu or Lark document into a **new private document** and verify that images keep their display sizes. Built for the case where a normal copy/paste or markdown round-trip stretches or shrinks images.
 
+> How it runs: local `lark-cli` only; no telemetry; one new private document only — never overwrites, deletes or auto-shares.
+
 [中文说明](README.zh-CN.md)
 
 ## Who it is for
@@ -21,10 +23,15 @@ Not for: bypassing document copy restrictions, copying comments/permissions/hist
 
 Requirements: Python 3.9+ (https://www.python.org/downloads/), Node.js ≥16 (https://nodejs.org/), and Feishu's open-source `lark-cli` (https://github.com/larksuite/cli) logged in with a user identity that can read the source document and create a new one. The self-built app needs cloud-document read/write permission and must be able to read the source doc and create documents. If `lark-cli` is missing, not initialized, not logged in, or lacks permission, stop and ask the user to finish installation/authorization; do not use another write path or fabricate results.
 
-1. Install the pinned CLI version: `npm install -g @larksuite/cli@1.0.101`
-2. Initialize your app config: `lark-cli config init --app-id <YOUR_APP_ID> --app-secret-stdin --brand feishu`
-3. Log in with a user identity (use `<PROFILE>` of your own): `lark-cli auth login --profile <PROFILE> --domain docs`, then confirm with `lark-cli auth status --profile <PROFILE>`.
-4. Pass the same profile (or your default profile) when running the commands in `SKILL.md`.
+1. Install the pinned CLI version: `npm install -g @larksuite/cli@1.0.101`, then confirm `lark-cli --version` works.
+2. Initialize your app config: `lark-cli config init --app-id <YOUR_APP_ID> --app-secret-stdin --brand feishu`; paste the app secret from stdin and never write it to a file or chat.
+3. Log in with a user identity (use `<PROFILE>` of your own): `lark-cli auth login --profile <PROFILE> --domain docs`, then confirm with `lark-cli auth status --profile <PROFILE>` that the user identity is valid and can read the source doc and create documents.
+4. Pass the same profile (or your default profile) when running the commands in `SKILL.md`; if not the default, add `--profile <PROFILE>` to each `lark-cli` command.
+
+First-run check:
+1. `lark-cli --version` prints a version.
+2. `lark-cli auth status --profile <PROFILE>` shows a usable user identity.
+3. Run a read-only `docs +fetch` on a document you definitely can read and confirm you get XML before copying anything.
 
 ## How to use it
 
@@ -33,7 +40,7 @@ Ask your agent:
 - "Copy this Feishu doc to a new private doc and keep the images from stretching: <link>"
 - "Duplicate this Lark document with images and verify the image sizes: <link>"
 
-The skill fetches the source as XML, converts it to the create payload, creates the new document, fetches the copy back, and verifies image display sizes before reporting.
+The skill fetches the source as XML, converts it to the create payload, creates the new document, fetches the copy back, and verifies image display sizes before reporting. Confirm the target account and that the user asked for a copy before creating one; if the result is unclear, check the document list instead of retrying creation automatically.
 
 ## Known limits
 

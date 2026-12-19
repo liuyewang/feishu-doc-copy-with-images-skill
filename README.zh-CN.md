@@ -2,7 +2,7 @@
 
 把一个你有权复制的飞书 / Lark 文档复制成一份**新的私有文档**，并核对图片显示尺寸是否与源文档一致。针对「复制/粘贴或 markdown 往返后图片被拉伸变形」的场景。
 
-[English README](README.md)
+> 运行方式：本机调用已登录的 `lark-cli`；无遥测、不上传额外数据；只新建一份私有副本，不覆盖、不删除、不自动分享。
 
 ## 适合谁
 
@@ -21,10 +21,15 @@
 
 要求：Python 3.9+（https://www.python.org/downloads/）、Node.js ≥16（https://nodejs.org/）、飞书官方开源 CLI `lark-cli`（https://github.com/larksuite/cli）已登录，且有源文档读取与新建文档权限（自建应用需开通云文档读写权限）。未安装、未初始化、未登录或权限不足时停止操作，请用户先完成安装/授权；不要改用其他写接口或伪造结果。
 
-1. 安装固定版本：`npm install -g @larksuite/cli@1.0.101`
-2. 初始化应用配置：`lark-cli config init --app-id <YOUR_APP_ID> --app-secret-stdin --brand feishu`
-3. 用用户身份登录（`<PROFILE>` 自拟）：`lark-cli auth login --profile <PROFILE> --domain docs`，再用 `lark-cli auth status --profile <PROFILE>` 确认有效；
-4. 按 `SKILL.md` 里的命令执行时带上同一个 profile 或使用默认 profile。
+1. 安装固定版本：`npm install -g @larksuite/cli@1.0.101`，安装后运行 `lark-cli --version` 确认可用。
+2. 初始化应用配置：`lark-cli config init --app-id <YOUR_APP_ID> --app-secret-stdin --brand feishu`，按提示从标准输入粘贴 app secret，不要写入文件或聊天。
+3. 用用户身份登录并授权（`<PROFILE>` 自拟）：`lark-cli auth login --profile <PROFILE> --domain docs`，再用 `lark-cli auth status --profile <PROFILE>` 确认 user 身份有效且有源文档读取、新建文档权限。
+4. 按 `SKILL.md` 里的命令执行时带上同一个 profile 或使用默认 profile；如果不是默认 profile，在每条 `lark-cli` 命令后加 `--profile <PROFILE>`。
+
+首次使用自查：
+1. `lark-cli --version` 有输出；
+2. `lark-cli auth status --profile <PROFILE>` 显示 user 身份可用；
+3. 用一个你确定有权读取的文档试跑 `docs +fetch`（只读），确认能读到 XML 再开始复制。
 
 ## 怎么用
 
@@ -33,7 +38,7 @@
 - 「把这篇飞书文档复制成新的私有文档，别让图片变形：<链接>」
 - 「复制这份 Lark 文档并核对图片尺寸：<链接>」
 
-技能会以 XML 读取源文档、转换为创建负载、新建文档、回读副本并核对图片显示尺寸后报告。
+技能会以 XML 读取源文档、转换为创建负载、新建文档、回读副本并核对图片显示尺寸后报告。创建前确认目标账号和用户已要求创建副本；若结果不明先核对文档列表，不自动重试创建。
 
 ## 已知限制
 
