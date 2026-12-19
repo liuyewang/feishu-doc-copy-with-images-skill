@@ -4,6 +4,8 @@
 
 **丢一个你有权复制的飞书文档链接，说「复制成新的私有文档，别让图片变形」→ 拿到 ① 一份新的私有文档 ② 一份核对报告。**
 
+![飞书图文副本：一次真实运行的终端输出与核对报告](https://search01.shengcaiyoushu.com/skillhub/readme/u225977/skl_feishu-doc-copy-with-images/0edee0bb236c42c79cb7442978cc641d.png)
+
 - 核对报告写清：新文档地址、图片数量、每张图与源文档的显示尺寸对比、文本检查结果；
 - 有任何不一致就明确报「不通过」，不自动改源文档或副本；
 - 前提：本机已装并登录 `lark-cli`（`lark-cli auth status` 看到 user 可用），且有源文档读取 + 新建文档权限。
