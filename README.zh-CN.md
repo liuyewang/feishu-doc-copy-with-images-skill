@@ -1,5 +1,9 @@
 # 飞书图文副本（feishu-doc-copy-with-images）
 
+[![CI](https://github.com/liuyewang/feishu-doc-copy-with-images-skill/actions/workflows/test.yml/badge.svg)](https://github.com/liuyewang/feishu-doc-copy-with-images-skill/actions/workflows/test.yml)
+[![skills.sh](https://skills.sh/b/liuyewang/feishu-doc-copy-with-images-skill)](https://skills.sh/liuyewang/feishu-doc-copy-with-images-skill/feishu-doc-copy-with-images)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](LICENSE)
+
 ## 装完立刻能做什么
 
 **丢一个你有权复制的飞书文档链接，说「复制成新的私有文档，别让图片变形」→ 拿到 ① 一份新的私有文档 ② 一份核对报告。**
@@ -29,7 +33,13 @@
 
 ## 使用前准备
 
-要求：Python 3.9+（https://www.python.org/downloads/）、Node.js ≥16（https://nodejs.org/）、飞书官方开源 CLI `lark-cli`（https://github.com/larksuite/cli）已登录，且有源文档读取与新建文档权限（自建应用需开通云文档读写权限）。未安装、未初始化、未登录或权限不足时停止操作，请用户先完成安装/授权；不要改用其他写接口或伪造结果。
+要求：Python 3.9+、Node.js ≥16、飞书官方开源 CLI `lark-cli`（已登录，且有源文档读取与新建文档权限；自建应用需开通云文档读写权限）。
+
+- Python：<https://www.python.org/downloads/>
+- Node.js：<https://nodejs.org/>
+- lark-cli 仓库：<https://github.com/larksuite/cli>
+
+未安装、未初始化、未登录或权限不足时停止操作，请用户先完成安装/授权；不要改用其他写接口或伪造结果。
 
 1. 安装固定版本：`npm install -g @larksuite/cli@1.0.101`，安装后运行 `lark-cli --version` 确认可用。
 2. 初始化应用配置：`lark-cli config init --app-id <YOUR_APP_ID> --app-secret-stdin --brand feishu`，按提示从标准输入粘贴 app secret，不要写入文件或聊天。

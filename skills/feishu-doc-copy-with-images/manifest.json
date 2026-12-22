@@ -1,6 +1,6 @@
 {
   "code": "feishu-doc-copy-with-images",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "type": "skill",
   "source": "生财 SkillHub",
   "url": "https://scys.com/skillhub/skills/skl_feishu-doc-copy-with-images",
@@ -34,5 +34,5 @@
       "when": "回读副本并核对图片/文本后"
     }
   ],
-  "changelog": "命令行输出在 Windows 下强制 UTF-8（避免中文被转义成 \\uXXXX）；CLI 测试统一 UTF-8 读取。"
+  "changelog": "安装说明里被全角括号吞掉的链接改成独立链接行（SKILL.md 与中英文 README 同步）；英文 README 补 CI/skills.sh 徽章、首屏「说一句拿到什么」与真实运行截图。"
 }

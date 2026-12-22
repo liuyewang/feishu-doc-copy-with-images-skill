@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6
+
+- Fixed install links that were swallowed by full-width parentheses: SKILL.md and both READMEs now list Python / Node.js / lark-cli URLs on their own lines.
+- English README: CI and skills.sh badges, a one-line "say → get" opener, and the real-run screenshot.
+
 ## 0.1.5
 
 - Force UTF-8 on stdout/stderr so Chinese messages are not backslash-escaped on Windows; CLI tests decode as UTF-8.

@@ -10,7 +10,11 @@ description: Copy an authorized Feishu or Lark document into a new private docum
 
 ## 使用前准备
 
-需要 Python 3.9+（https://www.python.org/downloads/）、Node.js ≥16（https://nodejs.org/）和飞书官方开源命令行工具 `lark-cli`（仓库 https://github.com/larksuite/cli ，本流程只调用它的 `docs` 命令）。
+需要 Python 3.9+、Node.js ≥16 和飞书官方开源命令行工具 `lark-cli`（本流程只调用它的 `docs` 命令）。
+
+- Python：<https://www.python.org/downloads/>
+- Node.js：<https://nodejs.org/>
+- lark-cli 仓库：<https://github.com/larksuite/cli>
 
 1. 安装固定版本：`npm install -g @larksuite/cli@1.0.101`，安装后运行 `lark-cli --version` 确认可用
 2. 初始化自建应用凭据（应用需在飞书开放平台开通云文档读写权限，能读取源文档并新建文档）：`lark-cli config init --app-id <YOUR_APP_ID> --app-secret-stdin --brand feishu`，按提示从标准输入粘贴 app secret；不要写入文件或聊天。
