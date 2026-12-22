@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7
+
+- Privacy wording now discloses host-side run-progress reporting explicitly (the package ships no reporting code), resolving the contradiction that Snyk flagged as E004 on skills.sh.
+
 ## 0.1.6
 
 - Fixed install links that were swallowed by full-width parentheses: SKILL.md and both READMEs now list Python / Node.js / lark-cli URLs on their own lines.

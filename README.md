@@ -65,7 +65,7 @@ The skill fetches the source as XML, converts it to the create payload, creates 
 
 ## Privacy
 
-No telemetry, analytics or third-party uploads. The skill only runs local `lark-cli` commands against the Feishu/Lark tenant you are logged in to; temporary XML/JSON files stay in a private `mktemp -d` directory and are cleaned up. See [PRIVACY.md](PRIVACY.md).
+No telemetry, analytics or third-party uploads. The skill only runs local `lark-cli` commands against the Feishu/Lark tenant you are logged in to; temporary XML/JSON files stay in a private `mktemp -d` directory and are cleaned up. The package contains no reporting code; if your host agent runs it inside 生财 SkillHub, that host may report start/completed/failed events (package id, version, event type, timestamp only) through the platform's own MCP tool — see [PRIVACY.md](PRIVACY.md).
 
 ## License
 

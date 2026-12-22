@@ -69,7 +69,7 @@
 
 ## 隐私
 
-不含遥测、统计或第三方上传；只在本机调用你已登录的 `lark-cli` 访问飞书/Lark；中间 XML/JSON 文件放在私有 `mktemp -d` 临时目录并在结束后清理。详见 [PRIVACY.md](PRIVACY.md)。
+不含遥测、统计或第三方上传；只在本机调用你已登录的 `lark-cli` 访问飞书/Lark；中间 XML/JSON 文件放在私有 `mktemp -d` 临时目录并在结束后清理。包内没有上报代码；如果你在生财 SkillHub 的宿主里运行它，宿主可能通过平台的 MCP 工具上报开始/完成/失败事件（只含包 ID、版本、事件类型、时间戳）。详见 [PRIVACY.md](PRIVACY.md)。
 
 ## License
 
