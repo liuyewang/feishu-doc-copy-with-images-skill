@@ -1,7 +1,7 @@
 {
   "name": "feishu-doc-copy-with-images-skill",
-  "version": "0.1.7",
-  "description": "Copy an authorized Feishu/Lark document into a new private document while preserving image display sizes.",
+  "version": "0.1.8",
+  "description": "Interactively copy one authorized Feishu/Lark document and verify image sizes.",
   "author": {
     "name": "liuyewang",
     "url": "https://github.com/liuyewang"
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "Feishu Doc Copy with Images",
     "shortDescription": "Copy Feishu/Lark docs preserving image display sizes",
-    "longDescription": "Fetch an authorized Feishu or Lark document as XML, create a new private document, and verify that image display sizes match the source. Requires a locally logged-in lark-cli.",
+    "longDescription": "Guide the operator through a local, confirmed read, single creation and readback using their trusted Lark CLI. Confirm private defaults before copying.",
     "developerName": "liuyewang",
     "category": "Productivity",
     "composerIcon": "./assets/icon.svg",

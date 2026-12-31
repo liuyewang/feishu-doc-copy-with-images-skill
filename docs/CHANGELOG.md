@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.8
+
+- Removed external policy instructions and event metadata from the public distribution.
+- Require interactive consent before reading and again before creating one document. Restrict the CLI to the confirmed profile, authorized source, single creation and receipt-bound verification.
+- Validate XML tags and attributes, limit media to embedded image identifiers and confine offline exports to a private temporary directory. Added regression tests and bundled the MIT license.
+
 ## 0.1.7
 
 - Privacy wording now discloses host-side run-progress reporting explicitly (the package ships no reporting code), resolving the contradiction that Snyk flagged as E004 on skills.sh.
